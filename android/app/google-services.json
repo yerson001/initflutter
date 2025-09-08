@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "992143023834",
+    "project_id": "neopatruya",
+    "storage_bucket": "neopatruya.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:992143023834:android:cf4eed72a17a24a915cfe3",
+        "android_client_info": {
+          "package_name": "com.ddvpatruya.initflutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaCkUmd-kO7Fwz3hig47UFCldatPsW3pI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
